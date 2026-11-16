@@ -31,7 +31,7 @@ jobs:
 
           # Landing page: the syllabus.
           pandoc syllabus.md \
-            --standalone --katex=https://cdn.jsdelivr.net/npm/katex@0.16/dist/ --css style.css \
+            --standalone --katex=https://cdn.jsdelivr.net/npm/katex@0.16/dist/ --css style.css --include-in-header theme.html \
             --metadata pagetitle="Physics 421 — Thermodynamics & Statistical Mechanics" \
             --output _site/index.html
           cp style.css _site/
@@ -41,7 +41,7 @@ jobs:
             mkdir -p _site/notes
             for f in notes/*.md; do
               pandoc "$f" \
-                --standalone --katex=https://cdn.jsdelivr.net/npm/katex@0.16/dist/ --css ../style.css \
+                --standalone --katex=https://cdn.jsdelivr.net/npm/katex@0.16/dist/ --css ../style.css --include-in-header theme.html \
                 --metadata pagetitle="Physics 421" \
                 --output "_site/notes/$(basename "${f%.md}").html"
             done

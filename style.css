@@ -13,6 +13,32 @@ body {
   line-height: 1.5;
 }
 
+/* Dark mode: set by the toggle button (theme.html), which puts
+   data-theme="dark" on <html> and remembers the choice per browser. */
+html[data-theme="dark"] {
+  background: #000;
+  color: #f2ead8;   /* cream — pure white on black is too stark */
+  color-scheme: dark;   /* dark scrollbars and form controls too */
+}
+
+/* Default link blue/purple is unreadable on black. */
+html[data-theme="dark"] a { color: #8ab4f8; }
+html[data-theme="dark"] a:visited { color: #c58af9; }
+
+.theme-toggle {
+  position: fixed;
+  top: .75rem;
+  right: .75rem;
+  padding: .2rem .6rem;
+  font: inherit;
+  font-size: .85rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
 /* Lecture screenshots are ~1700px wide; without this they blow the layout
    out to their natural width and the text column drifts off-centre. */
 img {
@@ -37,7 +63,7 @@ table {
 
 th {
   text-align: left;
-  border-bottom: 1px solid #000;
+  border-bottom: 1px solid currentColor;
 }
 
 th, td {
@@ -68,4 +94,6 @@ pre, code { overflow-x: auto; max-width: 100%; }
   body { max-width: none; padding: 0; }
   a { text-decoration: none; color: inherit; }
   tr { page-break-inside: avoid; }
+  .theme-toggle { display: none; }
+  html[data-theme="dark"] { background: #fff; color: #000; }
 }

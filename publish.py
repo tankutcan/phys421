@@ -36,7 +36,16 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 
-VAULT = Path.home() / "Documents" / "Obsidian Vault"
+#VAULT = Path.home() / "iCloud Drive/Documents" / "Obsidian Vault"
+VAULT = (
+    Path.home()
+    / "Library"
+    / "Mobile Documents"
+    / "com~apple~CloudDocs"
+    / "Documents"
+    / "Obsidian Vault"
+)
+
 SOURCE = VAULT / "Physics 421"
 IMAGES = VAULT / "images"
 
