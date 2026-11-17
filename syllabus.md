@@ -82,8 +82,8 @@ I will regularly update the calendar with lecture notes and reading assignments.
 | 11 | M Nov 2  | Boltzmann distribution | 6.1-6.2 |6.16, 6.17, 6.18, 6.19, 6.20, 6.22  |[Lecture 16](notes/lecture-16.html)
 | 11 | W Nov 4  | Boltzmann distribution | 6.3-6.4 |6.31, 6.35, 6.38, 6.41 | [Lecture 17](notes/lecture-17.html)
 | 12 | M Nov 9  | Partition Functions and Free Energy | 6.5-6.6  | 6.42, 6.43, 6.44|  [Lecture 18](notes/lecture-18.html)
-| 12 | W Nov 11 | Ideal Gas Law from Stat Mech | 6.7 |  6.45, 6.51, 6.52 |
-| 13 | M Nov 16 | Review Ch. 4-6 |  |  |
+| 12 | W Nov 11 | Ideal Gas Law from Stat Mech | 6.7 |  6.45, 6.51, 6.52 | [Lecture 19](notes/lecture-19.html)
+| 13 | M Nov 16 | Review Ch. 4-6 |  |  | [Lecture 20](notes/lecture-20.html) 
 | 13 | W Nov 18 |**Exam 2**  |  |  |
 | 14 | M Nov 23 | Bosons and Fermions | 7.1 - 7.2  | 7.3, 7.6, 7.7, 7.8, 7.12  |
 | 14 | W Nov 25 | *No class — Thanksgiving* | — |  |

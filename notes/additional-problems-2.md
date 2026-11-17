@@ -49,6 +49,67 @@ $$
 
 **(b)** What is the entropy in the limit $T \to 0$ and $T \to \infty$? You can obtain this in any way you like, but explain your reasoning.
 
+
+**Solution:** There are only two spins, and each spin takes on two states, which means there are a total of $2^{2} = 4$ configurations. So we just enumerate
+
+$$
+E(1,1) = E(-1,-1) = -J, \quad E(1, -1) = E(-1, 1) = J
+$$
+Therefore, the partition function is
+
+$$
+Z = \sum_{s_{1}, s_{2}}e^{ - \beta E(s_{1}, s_{2})} = 2 e^{ - \beta J} + 2 e^{ \beta J}
+$$
+
+**b)** To get the entropy, I will use $F = - k T \ln Z = U - T S$. I already have $Z$, whcih means I just need $U$. I can get $U$ from the expectation value
+
+$$
+U = \langle E \rangle = \frac{J}{Z} \left( 2 e^{ - \beta J} - 2 e^{ \beta J}\right) 
+$$
+So that from $- k T \ln Z = U - TS$ I get
+
+$$
+S = \frac{U}{T} + k_{B} \ln Z = k_{B} \beta U + k_{B} \ln Z
+$$
+As $T \to 0$, I will take $\beta \to \infty$. In this limit, 
+
+$$
+Z \sim 2 e^{ \beta J}, \quad U \sim  J \frac{- 2 e^{ \beta J}}{2 e^{ \beta J}}  = -J
+$$
+and
+
+$$
+S \sim k_{B} \beta ( -  J) + k_{B} \ln(2 e^{ \beta J}) = -  k_{B} \beta J +  k_{B} \beta J + k_{B} \ln 2 = k_{B} \ln 2
+$$
+
+This can be seen simply in the following way. When $T \to 0$, The probabilities for each energy state become
+
+$$
+P(E = - J) = \frac{2 e^{\beta J}}{Z} \to 1, \quad P(E = +J)  = \frac{2 e^{-\beta J}}{Z} \to 0 
+$$
+The probability to be in the lowest energy state is one, so the system has to be in the lowest energy state. This means we are reduced to calculating the entropy of the system in its lowest energy state, which is $S(U = - J) = k_{B} \ln \Omega(U = - J)$. But the lowest energy state has multiplicity $\Omega(U = - J) = 2$, therefore $S  = k_{B} \ln 2$. 
+
+
+For $T \to \infty$, I take $\beta \to 0$. Then
+
+$$
+Z \to 4, \quad U \to \frac{J}{4} \left( (1 - \beta J + (\beta J)^{2}/2 + ...)  - (1  + \beta J + (\beta J)^{2}/2 + ...)\right) \approx - \frac{2 J \beta}{4} + ...
+$$
+Which means $\beta U \to 0$ and all that's left is
+
+$$
+S \to  k_{B} \ln 4 
+$$
+
+This limit can be understood simply in another way. When temperature goes to infinity, all states are equally probable
+
+$$
+P(E = - J) = P(E = +J) = \frac{1}{2}
+$$
+This means every microscopic configuration is equally probable. When all accessible configurations have equal probability, the entropy becomes just the log of the multiplicity of accessible configurations. In this case, because all of the configurations have equal probability, they are all accessible, and so the entropy is just the  log of the total number of possible configurations, which is $2^{2} = 4$. 
+
+
+
 ***
 
 ### Problem 4
