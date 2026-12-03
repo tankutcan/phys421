@@ -8,6 +8,7 @@ title: "Physics 421 — Lecture Notes"
 - [Lecture 1](lecture-1.html)
 - [Additional Problems 2](additional-problems-2.html)
 - [Lecture 2](lecture-2.html)
+- [Additional Problems 3](additional-problems-3.html)
 - [Lecture 3](lecture-3.html)
 - [Lecture 4](lecture-4.html)
 - [Lecture 5](lecture-5.html)

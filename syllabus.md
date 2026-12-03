@@ -101,6 +101,8 @@ For your homework, you can also choose from the following set of additional prob
 
 [Additional Problems, Ch 4 - 6](notes/additional-problems-2.html)
 
+[Additional Problems, Ch 1 - 7](notes/additional-problems-3.html)
+
 ## Lecture Notes
 Caution: lecture notes are not proofread, and may contain errors. If you think you spot an error, please let me know!
 
