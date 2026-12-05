@@ -43,6 +43,18 @@ E   | Final          | 40   |
 
 The final grade will be ${\rm max}(A + B + C + D+E, (C + D + E)/80)$. In other words, A and B can only help. 
 
+To calculate this yourself:
+
+A = fraction of problem sets completed times 10
+
+B = fraction of quizzes taken times 10
+
+C = (exam 1 score/30) times 20
+
+D = (exam 2 score/40) times 20
+
+Note that C and D can be larger than 20. 
+
 
 ## Policies
 
