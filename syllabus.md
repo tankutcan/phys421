@@ -97,12 +97,12 @@ I will regularly update the calendar with lecture notes and reading assignments.
 | 12 | W Nov 11 | Ideal Gas Law from Stat Mech | 6.7 |  6.45, 6.51, 6.52 | [Lecture 19](notes/lecture-19.html)
 | 13 | M Nov 16 | Review Ch. 4-6 |  |  | [Lecture 20](notes/lecture-20.html) 
 | 13 | W Nov 18 |**Exam 2**  |  |  |
-| 14 | M Nov 23 | Bosons and Fermions | 7.1 - 7.2  | 7.3, 7.6, 7.7, 7.8, 7.12  | [Lecture 21]
+| 14 | M Nov 23 | Bosons and Fermions | 7.1 - 7.2  | 7.3, 7.6, 7.7, 7.8, 7.12  | [Lecture 21](notes/lecture-21.html)
 | 14 | W Nov 25 | *No class — Thanksgiving* | — |  |
-| 15 | M Nov 30 | Bosons and Fermions  | 7.1 - 7.2 |  | [Lecture 22]
-| 15 | W Dec 2  | Fermi Gases | 7.3 | 7.16, 7.17, 7.20, 7.23, 7.27, 7.28| [Lecture 23](notes/lecture-23.html)
+| 15 | M Nov 30 | Bosons and Fermions, Density of States  | 7.1 - 7.2 |  | [Lecture 22](notes/lecture-22.html)
+| 15 | W Dec 2  | Electrons and Phonons in Graphene | 7.3 | 7.16, 7.17, 7.20, 7.23, 7.27, 7.28| [Lecture 23](notes/lecture-23.html)
 | 16 | M Dec 7  | Bose-Einstein Condensation | 7.4 | 7.37, 7.43, 7.44, 7.45, 7.53, 7.54| [Lecture 24](notes/lecture-24.html)
-| 16 | W Dec 9  | Blackbody radiation, Problem Solving  | 7.5 - 7.6 |7.72, 7.74 |
+| 16 | W Dec 9  | Cosmic Microwave Background and Blackbody radiation, Problem Solving  | 7.5 - 7.6 |7.72, 7.74 |
 |    | M Dec 14 | **Final Exam** 11:30am - 2pm| | |
 :::
 
