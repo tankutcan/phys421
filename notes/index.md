@@ -27,5 +27,6 @@ title: "Physics 421 — Lecture Notes"
 - [Lecture 18](lecture-18.html)
 - [Lecture 19](lecture-19.html)
 - [Lecture 20](lecture-20.html)
+- [Lecture 23](lecture-23.html)
 - [Lecture 24](lecture-24.html)
 - [Additional Problems](additional-problems.html)

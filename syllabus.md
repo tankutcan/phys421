@@ -100,7 +100,7 @@ I will regularly update the calendar with lecture notes and reading assignments.
 | 14 | M Nov 23 | Bosons and Fermions | 7.1 - 7.2  | 7.3, 7.6, 7.7, 7.8, 7.12  | [Lecture 21]
 | 14 | W Nov 25 | *No class — Thanksgiving* | — |  |
 | 15 | M Nov 30 | Bosons and Fermions  | 7.1 - 7.2 |  | [Lecture 22]
-| 15 | W Dec 2  | Fermi Gases | 7.3 | 7.16, 7.17, 7.20, 7.23, 7.27, 7.28| [Lecture 23]
+| 15 | W Dec 2  | Fermi Gases | 7.3 | 7.16, 7.17, 7.20, 7.23, 7.27, 7.28| [Lecture 23](notes/lecture-23.html)
 | 16 | M Dec 7  | Bose-Einstein Condensation | 7.4 | 7.37, 7.43, 7.44, 7.45, 7.53, 7.54| [Lecture 24](notes/lecture-24.html)
 | 16 | W Dec 9  | Blackbody radiation, Problem Solving  | 7.5 - 7.6 |7.72, 7.74 |
 |    | M Dec 14 | **Final Exam** 11:30am - 2pm| | |
