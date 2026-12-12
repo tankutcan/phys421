@@ -109,11 +109,11 @@ I will regularly update the calendar with lecture notes and reading assignments.
 ## Extra Homework Problems
 For your homework, you can also choose from the following set of additional problems, which I will keep adding to as the semester progresses. These are problems I used on past exams.
 
-[Additional Problems, Ch. 1- 3](notes/additional-problems.html)
+[Additional Problems, Ch. 1- 3](notes/additional-problems.html) [with solutions](notes/additional-problems-with-solutions.html)
 
 [Additional Problems, Ch 4 - 6](notes/additional-problems-2.html)
 
-[Additional Problems, Ch 1 - 7](notes/additional-problems-3.html)
+[Additional Problems, Ch 1 - 7](notes/additional-problems-3.html) [with solutions](notes/additional-problems-3-with-solutions.html)
 
 ## Lecture Notes
 Caution: lecture notes are not proofread, and may contain errors. If you think you spot an error, please let me know!
